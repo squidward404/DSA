@@ -35,12 +35,12 @@ if(start==NULL){
    cout<<"AGE: "<<start->age<<"\n";
    cout<<"GPA: "<<start->gpa<<"\n";
    cout<<"----------------------\n";  
-   /*while(temp->next!=NULL){
-    temp=temp->next;
+   /*while(temp!=NULL){
     cout<<"----------------------\n";
     cout<<"Name: "<<temp->name<<"\n";  print the remining nodes at each iteration(for multiple nodes).
     cout<<"AGE: "<<temp->age<<"\n";
     cout<<"GPA: "<<temp->gpa<<"\n";
     cout<<"----------------------\n";
+    temp=temp->next;
    }*/
 }

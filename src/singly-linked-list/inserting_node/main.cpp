@@ -123,17 +123,13 @@ void print_nodes(){
     cout<<"List is empty.Try inserting nodes!";
     return;
   }
-   cout<<"----------------------\n";
-   cout<<"Name: "<<temp->name<<"\n"; //print the first node before temp starts moving
-   cout<<"AGE: "<<temp->age<<"\n";
-   cout<<"GPA: "<<temp->gpa<<"\n";
-   cout<<"----------------------\n";
-  while(temp->next!=NULL){
-   temp=temp->next;
+   
+  while(temp!=NULL){
    cout<<"Name: "<<temp->name<<"\n";
    cout<<"AGE: "<<temp->age<<"\n";
    cout<<"GPA: "<<temp->gpa<<"\n";
    cout<<"----------------------\n";
+   temp=temp->next;
   }
   cout<<endl;
 }
