@@ -10,4 +10,4 @@
 
 2.<a href="/src/doubly-linked-list/deleting_node/main.cpp">Deleting node</a>
 
-3.<a href="/src/doubly-linked-list/searching_node/main.cpp">Deleting node</a>
+3.<a href="/src/doubly-linked-list/searching_node/main.cpp">Searching node</a>
