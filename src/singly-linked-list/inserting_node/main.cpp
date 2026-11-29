@@ -4,9 +4,9 @@ struct Student{
 char name[30];
 int age;
 float gpa;
-Student *next; //address portion of the node
+Student *next; 
 };
-Student *start=NULL; //initially the list is empty
+Student *start=NULL; 
 void insert_beg(Student *p);
 void insert_end(Student *p);
 void insert_mid(int n,Student *p);
@@ -23,7 +23,7 @@ cout<<"@ What to do: ";
 cin>>choice;
 switch(choice){
     case 1:{
-    Student *p=new Student; //create the first node but nothing points to it yet
+    Student *p=new Student; 
     cout<<"Enter name of the student: ";
     cin>>ws;
     cin.get(p->name,30);
@@ -74,15 +74,15 @@ switch(choice){
 cout<<"BYE.";
 }
 void insert_beg(Student *p){
-Student *temp; //temporary pointer to hold the address of the start pointer
-if(start==NULL){ //check if the list is empty(it is for the first round)
+Student *temp; 
+if(start==NULL){ 
 start=p;
 p->next=NULL;
 cout<<"Node inserted at the beginning";
 }else{
   temp=start;
-  start=p; //the start pointer points to the new node
-  p->next=temp; //the new node points to the previous first node  
+  start=p; 
+  p->next=temp;  
   cout<<"Node inserted at the beginning";
 }
 cout<<endl;
@@ -94,23 +94,23 @@ if(start==NULL){
   p->next=NULL;
   cout<<"Node inserted at the end";
 }else{
-temp=start; //temp starts from head so temp->next is the same as the data part of the first node p->next
+temp=start; 
 while(temp->next!=NULL){
-temp=temp->next; //go until temp->next=NULL
+temp=temp->next; 
 }
-temp->next=p; //the next pointer of the last node points at p instead of NULL
-p->next=NULL; //the next pointer of the new node points at NULL
+temp->next=p; 
+p->next=NULL; 
 }
 cout<<endl;
 }
 void insert_mid(int n,Student *p){
 Student *temp=start;
 for(int i=0;i<n-1;++i){
-  if(temp==NULL){
-    cout<<"Less than "<<n<<" nodes.Insert more nodes.";
+  if(start==NULL || n<1){
+    cout<<"Invalid position or empty list!";
     return;
-  }
-  temp=temp->next; //adjust temp->next to the NULL position when the loop ends
+}
+  temp=temp->next; 
 }
 p->next=temp->next;
 temp->next=p;
