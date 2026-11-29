@@ -125,6 +125,7 @@ void print_nodes(){
   }
    
   while(temp!=NULL){
+   cout<<"----------------------\n";
    cout<<"Name: "<<temp->name<<"\n";
    cout<<"AGE: "<<temp->age<<"\n";
    cout<<"GPA: "<<temp->gpa<<"\n";
