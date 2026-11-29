@@ -25,7 +25,7 @@ cout<<"@ What to do: ";
 cin>>choice;
 switch(choice){
     case 1:{
-    Student *p=new Student; //create the first node but nothing points to it yet
+    Student *p=new Student; 
     cout<<"Enter name of the student: ";
     cin>>ws;
     cin.get(p->name,30);
@@ -80,8 +80,8 @@ if(start==NULL){
     return;
 }
 Student *temp=start;
-start=temp->next; //jump over the first node
-delete temp; //remove the first node
+start=temp->next; 
+delete temp; 
 cout<<"Node deleted!";
 }
 void delete_last(){
@@ -99,7 +99,7 @@ if(start->next==NULL){
 while(temp->next->next!=NULL){
   temp=temp->next;
 }
-Student *temp2=temp->next; //second pointer to the node being deleted
+Student *temp2=temp->next; 
 temp->next=NULL;
 delete temp2;
 cout<<"Node deleted!";
@@ -109,21 +109,26 @@ if(start==NULL){
 cout<<"Error! List is empty.Try inserting nodes.";
     return;
 }
-  Student* temp=start;
-if(start->next==NULL){
-delete_first();
-return ;
+if(n<1){
+cout<<"Invalid position!";
+    return;
 }
-for(int i=0;i<n-2;++i){
-  if(temp==NULL){
-  cout<<"Node not found!";
-  return ;
-  }
-  temp=temp->next;
+if(n==1){
+delete_first();
+    return;
+}
+Student* temp=start;
+for(int i=1;i<n-1 && temp!=NULL;++i){
+temp=temp->next;
+}
+if(temp==NULL || temp->next==NULL){
+cout<<"Node not found!";
+    return;
 }
 Student *temp2=temp->next;
 temp->next=temp2->next;
 delete temp2;
+cout<<"Node deleted!";
 }
 void print_nodes(){
   Student *temp=start;
