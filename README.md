@@ -1,5 +1,5 @@
 # DSA
-## Reading order
+## CHAPTER 3
 ### 1.SLL
 1.<a href="/src/singly-linked-list/inserting_node/main.cpp">Inserting node</a>
 
@@ -11,3 +11,7 @@
 2.<a href="/src/doubly-linked-list/deleting_node/main.cpp">Deleting node</a>
 
 3.<a href="/src/doubly-linked-list/searching_node/main.cpp">Searching node</a>
+## CHAPTER 4
+1.<a href="/src/array-based-stack-implementation/main.cpp">Array based stack implementation</a>    
+
+2.<a href="/src/linked-list-stack-implementation/main.cpp">Linked list stack implementation</a>  
