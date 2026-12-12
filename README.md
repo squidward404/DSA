@@ -14,4 +14,6 @@
 ## CHAPTER 4
 1.<a href="/src/array-based-stack-implementation/main.cpp">Array based stack implementation</a>    
 
-2.<a href="/src/linked-list-stack-implementation/main.cpp">Linked list stack implementation</a>  
+2.<a href="/src/linked-list-stack-implementation/main.cpp">Linked list stack implementation</a> 
+
+3.<a href="/src/Applications-of-stack/main.cpp">Applications of stack </a> 
