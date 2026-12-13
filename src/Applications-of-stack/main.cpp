@@ -1,6 +1,7 @@
 #include<iostream>
 #include<cstring>
 #include "tobinary.h"
+#include"postfix.h"
 using namespace std;
 void stringReverse(char original[],char reversed[]);
 void checkPalendrome(char original[],char reversed[]);
@@ -14,7 +15,7 @@ int top=-1;
 int main(){
 int choice;
 do{
-cout<<"\n1.Reverse String and check palindrome\n2.Convert decimal to binary\n3.Exit\n\n@What to do: ";
+cout<<"\n1.Reverse String and check palindrome\n2.Convert decimal to binary\n3.Postfix evaluation\n4.Exit\n\n@What to do: ";
 cin>>choice;
 cin.ignore();
 switch(choice){
@@ -28,13 +29,16 @@ switch(choice){
     decimalToBinary();
     break;
     case 3:
+    postfix();
+    break;
+    case 4:
     cout<<"BYE!";
     break;
     default:
     cout<<"Wrong choice!Try again.";
     break;
 }
-}while(choice!=3);
+}while(choice!=4);
 }
 void stringReverse(char original[],char reversed[]){
    int i=0;
