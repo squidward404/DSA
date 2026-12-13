@@ -17,3 +17,7 @@
 2.<a href="/src/linked-list-stack-implementation/main.cpp">Linked list stack implementation</a> 
 
 3.<a href="/src/Applications-of-stack/main.cpp">Applications of stack </a> 
+
+Libraries
+
+└─ 1. decimal to binary conversion<a href="/src/Applications-of-stack/tobinary.h">(tobinary.h) </a> 
