@@ -1,16 +1,17 @@
 #include<iostream>
 using namespace std;
-struct node{
+struct Node{
     int num;
-    node*leftchild;
-    node*rightchild;
+    Node*rightchild;
+    Node*leftchild;
 };
-node *root=NULL;
-node* insert(node*root,int num);
+Node*RNP=NULL;
+Node*NNP;
+void insertBST(Node*&RNP,Node*NNP);
 int main(){
-    int choice,num;
-    do{
-       cout<<"\n1.Insert a node.\n";
+int choice;
+do{
+cout<<"\n1.Insert a node.\n";
        cout<<"2.Delete a node.\n";
        cout<<"3.Search for a node. \n";
        cout<<"4.Traverse.\n";
@@ -19,44 +20,56 @@ int main(){
        cout<<"@ What to do: ";
        cin>>choice; 
        switch(choice){
-        case 1 :
-        cout<<"Enter node value: ";
+        case 1:
+        Node*p=new Node;
+        cout<<"Enter a number to insert: ";
+        int num;
         cin>>num;
-        root=insert(root,num);
+        p->num=num;
+        p->leftchild=NULL;
+        p->rightchild=NULL;
+        NNP=p;
+        insertBST(RNP,NNP);
         break;
-        case 2 :
+        case 2:
         break;
-        case 3 :
+        case 3:
         break;
-        case 4 :
+        case 4:
         break;
-        case 5 :
+        case 5:
         break;
-        case 6 :
-        cout<<"BYE!";
-        break;
-        default:
-        cout<<"Entered wrong choice!";
+        case 6:
         break;
        }
-    }while(choice!=6);
+}while(choice!=6);
 }
-node* insert(node*root,int num){
-if(root==NULL){
-    node*p=new node;
-    p->num=num;
-    p->leftchild=NULL;
-    p->rightchild=NULL;
-    return p;
+void insertBST(Node*&RNP,Node*NNP){
+    Node*temp=RNP;
+if(RNP==NULL){
+RNP=NNP;
+return ;
 }
-if(num>root->num){
-    root->rightchild=insert(root->rightchild,num);
+int inserted=0;
+while(inserted==0){
+if(temp->num<NNP->num){
+      if(temp->rightchild==NULL){
+    temp->rightchild=NNP;
+    inserted=1;
+      }else{
+temp=temp->rightchild;
+      }
+}else if(temp->num>NNP->num){
+    if(temp->leftchild==NULL){
+        temp->leftchild=NNP;
+        inserted=1;
+    }else{
+        temp=temp->leftchild;
+    }
+}else{
+    cout<<"Duplicate values not allowed!";
+    delete NNP;
+    inserted =1;
 }
-else if(num<root->num){
-   root->leftchild=insert(root->leftchild,num);
 }
-else{
-cout<<"No duplicate values allowed!";
-}
-return root;
 }
